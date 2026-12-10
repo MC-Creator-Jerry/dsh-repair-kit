@@ -1,0 +1,4 @@
+﻿# dsh-repair-kit bundle patch: inserts the repair tool plugin row.
+- insert:
+    - id: dsh-repair-kit
+      name: dsh-repair-kit
