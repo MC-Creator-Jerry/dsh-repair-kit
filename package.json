@@ -27,7 +27,16 @@
     "dsh",
     "plugin",
     "repair",
-    "diagnostics"
+    "diagnostics",
+    "deepseek-harness"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MC-Creator-Jerry/dsh-repair-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MC-Creator-Jerry/dsh-repair-kit/issues"
+  },
+  "homepage": "https://github.com/MC-Creator-Jerry/dsh-repair-kit#readme",
   "license": "MIT"
 }
