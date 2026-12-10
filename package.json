@@ -1,0 +1,33 @@
+{
+  "name": "dsh-repair-kit",
+  "version": "0.1.0",
+  "description": "Online diagnosis and repair tools for DSH and installed plugins.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "plugin",
+    "repair",
+    "diagnostics"
+  ],
+  "license": "MIT"
+}
